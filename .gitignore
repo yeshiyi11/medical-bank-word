@@ -1,0 +1,16 @@
+.DS_Store
+node_modules/
+private/
+work/
+out/
+outputs/
+*.docx
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.zip
+*.json
+!examples/reviewed.json
+.env
+.env.*
