@@ -1,0 +1,4 @@
+interface:
+  display_name: "医学题库整理助手"
+  short_description: "率先服务、规培与三基复习，逐层选库或按截图定位，核对后导出 Word"
+  default_prompt: "请使用 $medical-bank-word 让我逐层选择最终题库，再按截图或练习页整理，分批核对答案和数量，分别生成单选与填空背诵版 Word。"
